@@ -12,6 +12,16 @@ We get it. You're a developer, but suddenly you're also responsible for:
 You're expected to deploy fast **without breaking production.**  
 This repo is here to help.
 
+## What's inside
+
+| Folder | What you'll find |
+|---|---|
+| `gitlab/` | Ready-to-use GitLab CI pipelines: Terraform on AWS, Terraform on Google Cloud (OIDC and service account), Helm deploys, publishing Terraform modules. |
+| `ansible/system-config/` | Ansible roles for baseline Linux config: users, SSH keys, packages, MOTD, netplan, Duo 2FA, GlusterFS and more. |
+| `prometheus_grafana/` | A Prometheus + Alertmanager + Grafana setup with exporters, alert rules and a dashboard template. |
+| `aws/`, `azure/` | Small scripts: list AWS resources, sync Azure storage accounts. |
+| `cheatsheets/` | Quick references for OpenShift/Kubernetes, Podman/Docker and PostgreSQL/Oracle. |
+
 > ⚠️ **Important:** 
 
 These scripts aren’t a magic solution—they’re tools to get you started. They worked for us at a certain time, and we’re sharing them so you don’t have to reinvent the wheel. But every environment is different.
